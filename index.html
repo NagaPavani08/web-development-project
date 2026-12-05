@@ -1,62 +1,587 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naga Pavani | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Borigarla Naga Pavani | Portfolio & Resume</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f8ff;
+    color: #26364a;
+    line-height: 1.7;
+}
+
+header {
+    background: #153b64;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 { color: #b9ddff; }
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+nav a:hover { color: #a9d8ff; }
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+    background: linear-gradient(135deg, #d9edff, #ffffff);
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #153b64;
+}
+
+.hero h3 {
+    color: #3276ad;
+    margin: 10px;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 15px auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #236ba8;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover { background: #153b64; }
+
+section {
+    padding: 55px 8%;
+    scroll-margin-top: 20px;
+}
+
+.heading {
+    text-align: center;
+    color: #153b64;
+    font-size: 29px;
+    margin-bottom: 28px;
+}
+
+.box {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #dce7f2;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.detail {
+    background: #edf6ff;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+.detail strong { color: #236ba8; }
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 3px 13px #dce7f2;
+}
+
+.card h3 {
+    color: #236ba8;
+    margin-bottom: 10px;
+}
+
+.card a {
+    display: inline-block;
+    color: #236ba8;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 12px;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+}
+
+.skill {
+    background: #dfedfc;
+    color: #164d7a;
+    padding: 11px 21px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.status {
+    display: inline-block;
+    background: #e0f7eb;
+    color: #167448;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #dce7f2;
+}
+
+.resume h2 {
+    color: #153b64;
+    text-align: center;
+    font-size: 28px;
+}
+
+.resume .sub {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.resume h3 {
+    color: #236ba8;
+    border-bottom: 2px solid #dceafa;
+    margin: 23px 0 10px;
+    padding-bottom: 6px;
+}
+
+.resume ul { padding-left: 22px; }
+
+.resume a {
+    color: #236ba8;
+    overflow-wrap: anywhere;
+}
+
+.contact {
+    background: #e4f1ff;
+    text-align: center;
+}
+
+.contact a {
+    color: #165b96;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px;
+    display: inline-block;
+}
+
+footer {
+    background: #153b64;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    header { justify-content: center; }
+    nav { justify-content: center; }
+    .hero h1 { font-size: 30px; }
+    section { padding: 40px 6%; }
+    .resume { padding: 22px; }
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    #resume, #resume * {
+        visibility: visible;
+    }
+
+    #resume {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 20px;
+        box-shadow: none;
+    }
+
+    .resume h3 {
+        break-after: avoid;
+    }
+
+    .resume a {
+        color: black;
+        text-decoration: none;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Naga Pavani</h1>
-        <p>Computer Science Engineering Graduate</p>
-    </header>
+<header>
+<h2>Borigarla Naga Pavani</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certificates">Certificates</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-    <nav>
-        <a href="#about">About</a> |
-        <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> |
-        <a href="#contact">Contact</a>
-    </nav>
+<!-- HOME -->
 
-    <hr>
+<div class="hero" id="home">
+<h1>Borigarla Naga Pavani</h1>
+<h3>B.Tech Computer Science Graduate</h3>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I am a Computer Science Engineering graduate interested in
-            web development and software development.
-        </p>
-    </section>
+<p>
+An enthusiastic Computer Science graduate with an interest
+in technology, web development and software solutions.
+Passionate about learning new skills and building practical projects.
+</p>
 
-    <section id="skills">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-        </ul>
-    </section>
+<a href="#resume" class="btn">View My Resume</a>
+<a href="#projects" class="btn">Explore Projects</a>
 
-    <section id="projects">
-        <h2>Projects</h2>
-        <h3>Personal Portfolio Website</h3>
-        <p>
-            A portfolio website developed using HTML, CSS and JavaScript.
-        </p>
-    </section>
+<button class="btn" onclick="window.print()">
+Download Resume PDF
+</button>
+</div>
 
-    <section id="contact">
-        <h2>Contact</h2>
-        <p>Email: your-email@example.com</p>
-        <p>GitHub: github.com/NagaPavani08</p>
-    </section>
+<!-- ABOUT -->
 
-    <footer>
-        <p>© 2026 Naga Pavani</p>
-    </footer>
+<section id="about">
+<h2 class="heading">About Me</h2>
+
+<div class="box">
+<p>
+I am a B.Tech Computer Science and Engineering graduate
+from Tirumala Engineering College. I have knowledge of
+web development and programming concepts and have
+developed practical projects. I am looking for an
+entry-level opportunity where I can apply my skills,
+gain professional experience and contribute to
+organizational growth.
+</p>
+
+<div class="details">
+<div class="detail"><strong>Name:</strong> Borigarla Naga Pavani</div>
+<div class="detail"><strong>Degree:</strong> B.Tech CSE</div>
+<div class="detail"><strong>College:</strong> Tirumala Engineering College</div>
+<div class="detail"><strong>CGPA:</strong> 7.87</div>
+<div class="detail"><strong>Location:</strong> Andhra Pradesh, India</div>
+<div class="detail"><strong>Status:</strong> Fresher</div>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+<h2 class="heading">Education</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Bachelor of Technology</h3>
+<p>Computer Science and Engineering</p>
+<p>Tirumala Engineering College</p>
+<p>CGPA: 7.87</p>
+<span class="status">Completed</span>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+<h2 class="heading">Technical Skills</h2>
+
+<div class="skills">
+<span class="skill">HTML</span>
+<span class="skill">CSS</span>
+<span class="skill">JavaScript</span>
+<span class="skill">Java</span>
+</div>
+
+<h2 class="heading" style="margin-top:35px">
+Professional Skills
+</h2>
+
+<div class="skills">
+<span class="skill">Communication</span>
+<span class="skill">Teamwork</span>
+<span class="skill">Problem Solving</span>
+<span class="skill">Time Management</span>
+<span class="skill">Adaptability</span>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<h2 class="heading">My Projects</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Student Result Calculator</h3>
+<p>
+A web-based application designed to calculate
+student marks, total marks and percentage.
+</p>
+<p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+<a href="https://nagapavani08.github.io/student-result-calculator/"
+target="_blank">View Live Project →</a>
+</div>
+
+<div class="card">
+<h3>Career Tracker</h3>
+<p>
+A job application tracking website to manage
+job applications and monitor interview statuses.
+</p>
+<p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+<a href="https://nagapavani08.github.io/career-tracker/"
+target="_blank">View Live Project →</a>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+<h2 class="heading">Certifications & Training</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>NPTEL</h3>
+<p>Human Computer Interaction (English)</p>
+<span class="status">Completed</span>
+</div>
+
+<div class="card">
+<h3>Digital 101 Journey</h3>
+<p>Digital Skills Certification</p>
+<span class="status">Completed</span>
+</div>
+
+<div class="card">
+<h3>APBCOW</h3>
+<p>Web Development on Java</p>
+<span class="status">Currently Pursuing</span>
+</div>
+
+</div>
+</section>
+
+<!-- FULL RESUME -->
+
+<section id="resume">
+<h2 class="heading">My Professional Resume</h2>
+
+<div class="resume">
+
+<h2>BORIGARLA NAGA PAVANI</h2>
+
+<p class="sub">
+B.Tech – Computer Science and Engineering
+</p>
+
+<p style="text-align:center">
+Andhra Pradesh, India
+</p>
+
+<p style="text-align:center">
+Phone: ............
+</p>
+
+<p style="text-align:center">
+Email: nagapavaniborigarla08@gmail.com
+</p>
+
+<p style="text-align:center">
+GitHub:
+<a href="https://github.com/nagapavani08">
+github.com/nagapavani08
+</a>
+</p>
+
+<p style="text-align:center">
+LinkedIn:
+<a href="https://www.linkedin.com/in/naga-pavani-borigarla/">
+LinkedIn Profile
+</a>
+</p>
+
+<h3>CAREER OBJECTIVE</h3>
+
+<p>
+To obtain an entry-level position in a professional
+organization where I can utilize my technical knowledge,
+communication skills and problem-solving abilities while
+continuously learning and contributing to organizational growth.
+</p>
+
+<h3>EDUCATION</h3>
+
+<ul>
+<li>B.Tech – Computer Science and Engineering</li>
+<li>Tirumala Engineering College</li>
+<li>CGPA: 7.87</li>
+</ul>
+
+<h3>TECHNICAL SKILLS</h3>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Java</li>
+</ul>
+
+<h3>PROFESSIONAL SKILLS</h3>
+
+<ul>
+<li>Communication</li>
+<li>Teamwork</li>
+<li>Problem Solving</li>
+<li>Time Management</li>
+<li>Adaptability</li>
+</ul>
+
+<h3>PROJECTS</h3>
+
+<p><strong>1. Student Result Calculator</strong></p>
+<p>
+Developed a web application to calculate student marks,
+total marks and percentage.
+</p>
+<p>Technologies: HTML, CSS, JavaScript</p>
+<p>
+<a href="https://nagapavani08.github.io/student-result-calculator/">
+Live Project
+</a>
+</p>
+
+<br>
+
+<p><strong>2. Career Tracker</strong></p>
+<p>
+Developed a job application tracking website to
+manage applications and interview statuses.
+</p>
+<p>Technologies: HTML, CSS, JavaScript</p>
+<p>
+<a href="https://nagapavani08.github.io/career-tracker/">
+Live Project
+</a>
+</p>
+
+<h3>CERTIFICATIONS</h3>
+
+<ul>
+<li>NPTEL – Human Computer Interaction (English) – Completed</li>
+<li>Digital 101 Journey – Completed</li>
+<li>APBCOW – Web Development on Java – Currently Pursuing</li>
+</ul>
+
+<h3>DECLARATION</h3>
+
+<p>
+I hereby declare that the information provided above
+is true to the best of my knowledge and belief.
+</p>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+<h2 class="heading">Contact Me</h2>
+
+<p>Feel free to connect with me for career opportunities.</p>
+
+<p>
+<a href="tel:..........">Phone: ..........</a>
+</p>
+
+<p>
+<a href="mailto:nagapavaniborigarla08@gmail.com">
+Email: nagapavaniborigarla08@gmail.com
+</a>
+</p>
+
+<div>
+<a href="https://github.com/nagapavani08" target="_blank">
+GitHub
+</a>
+
+<a href="https://www.linkedin.com/in/naga-pavani-borigarla/"
+target="_blank">
+LinkedIn
+</a>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Borigarla Naga Pavani</p>
+<p>Personal Portfolio | HTML | CSS | JavaScript</p>
+</footer>
 
 </body>
 </html>
+  
